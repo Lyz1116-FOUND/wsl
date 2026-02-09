@@ -22,11 +22,15 @@
 
 ---
 
+<<<<<<< HEAD
 ## 教程结构
 
 ### 第一部分：环境配置（01-13章）
 
 建议按顺序阅读，完成基础环境搭建：
+=======
+## 教程结构（建议按顺序阅读）
+>>>>>>> ff3889da58936b63dc7f655f20a2ea32f3421ecd
 
 | 序号 | 文件名 | 内容简介 |
 |------|--------|----------|
@@ -37,7 +41,11 @@
 | 04 | [04-Miniconda安装与原理.md](04-Miniconda安装与原理.md) | Conda 是什么、Miniconda vs Anaconda、安装与 conda init |
 | 05 | [05-Conda环境创建与管理.md](05-Conda环境创建与管理.md) | 什么是环境、创建/激活/删除、自己起环境名 |
 | 06 | [06-Python与虚拟环境讲解.md](06-Python与虚拟环境讲解.md) | Python/解释器、python vs python3、pip vs conda |
+<<<<<<< HEAD
 | 07 | [07-PyTorch-Nightly安装.md](07-PyTorch-Nightly安装.md) | PyTorch 安装、CPU/CUDA、RTX 5060 优化建议 |
+=======
+| 07 | [07-PyTorch-Nightly安装.md](07-PyTorch-Nightly安装.md) | Nightly 是什么、CPU/CUDA、安装与验证 |
+>>>>>>> ff3889da58936b63dc7f655f20a2ea32f3421ecd
 | 08 | [08-深度学习常见库安装.md](08-深度学习常见库安装.md) | numpy/pandas/matplotlib/jupyter 等一整套命令 |
 | 09 | [09-Jupyter与ipynb讲解.md](09-Jupyter与ipynb讲解.md) | ipynb 是什么、和 .py 区别、kernel、注册 conda 环境为 kernel |
 | 10 | [10-VSCode连接WSL.md](10-VSCode连接WSL.md) | 为什么要用 VSCode、装哪些插件、如何连接 WSL |
@@ -46,6 +54,7 @@
 | 13 | [13-常见错误与排查.md](13-常见错误与排查.md) | conda 找不到、VSCode 选不到环境、torch 报错等 |
 | — | [appendix-常见问题FAQ.md](appendix-常见问题FAQ.md) | 常见问题集中问答 |
 
+<<<<<<< HEAD
 ### 第二部分：深度学习完整学习路径（14-38章）
 
 完成环境配置后，开始系统学习深度学习：
@@ -67,10 +76,13 @@
 | **[学习资源大全.md](学习资源大全.md)** | 📚 精选的课程、书籍、论文和工具链接 |
 | **[快速参考指南.md](快速参考指南.md)** | 📋 常用命令和代码片段速查表 |
 
+=======
+>>>>>>> ff3889da58936b63dc7f655f20a2ea32f3421ecd
 ---
 
 ## 使用说明
 
+<<<<<<< HEAD
 ### 快速开始
 
 **新手用户**：
@@ -86,11 +98,18 @@
 2. **遇到报错**：先看当前章节的「常见错误与解决」，再查 [13-常见错误与排查.md](13-常见错误与排查.md) 和 [appendix-常见问题FAQ.md](appendix-常见问题FAQ.md)。
 3. **终端**：默认使用 bash 或 zsh，不用 fish；所有命令都在 WSL 里的 Ubuntu 终端执行，除非特别说明「在 Windows 里做」。
 4. **实践为主**：每学一个概念就动手实现，通过项目巩固知识。
+=======
+1. **从哪里开始**：从 `00-整体介绍.md` 开始，按 01 → 02 → … → 13 的顺序一篇一篇做。
+2. **命令怎么用**：教程里会先给出「可直接复制粘贴」的命令，再在下面用「人话」解释每一行在干什么。
+3. **遇到报错**：先看当前章节的「常见错误与解决」，再查 [13-常见错误与排查.md](13-常见错误与排查.md) 和 [appendix-常见问题FAQ.md](appendix-常见问题FAQ.md)。
+4. **终端**：默认使用 bash 或 zsh，不用 fish；所有命令都在 WSL 里的 Ubuntu 终端执行，除非特别说明「在 Windows 里做」。
+>>>>>>> ff3889da58936b63dc7f655f20a2ea32f3421ecd
 
 ---
 
 ## 环境概览
 
+<<<<<<< HEAD
 ### 基础环境
 - **WSL**：Windows Subsystem for Linux，在 Windows 里跑 Linux
 - **发行版**：Ubuntu 24.04 LTS
@@ -116,3 +135,12 @@
 ---
 
 祝你一路顺利，有问题就翻对应章节和 FAQ。开始你的深度学习之旅吧！🚀
+=======
+- **WSL**：Windows Subsystem for Linux，在 Windows 里跑 Linux。
+- **发行版**：Ubuntu 24.04 LTS。
+- **Python 管理**：Miniconda（Conda 的轻量版）。
+- **深度学习**：PyTorch Nightly + 常用库（numpy、pandas、matplotlib、jupyter 等）。
+- **编辑器**：VSCode + WSL 扩展，在 WSL 里写 Python 和 Jupyter Notebook。
+
+祝你一路顺利，有问题就翻对应章节和 FAQ。
+>>>>>>> ff3889da58936b63dc7f655f20a2ea32f3421ecd
